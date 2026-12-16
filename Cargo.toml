@@ -1,0 +1,18 @@
+[package]
+name = "ara735"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 735 Testes de Ponta a Ponta — jornadas completas do usuário validadas passo a passo, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara735"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara735"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
