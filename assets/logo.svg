@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="36" fill="#17202a"/>
+  <rect x="118" y="34" width="88" height="140" rx="14" fill="#2e4053" stroke="#85929e" stroke-width="5"/>
+  <rect x="136" y="86" width="52" height="88" rx="7" fill="#0d1319"/>
+  <circle cx="162" cy="56" r="8" fill="#e74c3c"/>
+  <text x="162" y="80" text-anchor="middle" font-family="monospace" font-size="13" fill="#f5b041">SCAN</text>
+  <rect x="58" y="66" width="40" height="26" rx="10" fill="none" stroke="#aeb6bf" stroke-width="7"/>
+  <rect x="34" y="90" width="88" height="96" rx="12" fill="#2471a3" stroke="#0d1319" stroke-width="5"/>
+  <line x1="78" y1="90" x2="78" y2="186" stroke="#0d1319" stroke-width="5" opacity="0.45"/>
+  <rect x="50" y="120" width="56" height="34" rx="4" fill="#fdfefe" transform="rotate(-9 78 137)"/>
+  <text x="78" y="146" text-anchor="middle" font-family="monospace" font-size="24" font-weight="bold" fill="#1e8449">735✓</text>
+  <rect x="18" y="186" width="204" height="26" fill="#1b2631" stroke="#5d6d7e" stroke-width="4"/>
+  <circle cx="48" cy="199" r="8" fill="#5d6d7e"/><circle cx="96" cy="199" r="8" fill="#5d6d7e"/>
+  <circle cx="144" cy="199" r="8" fill="#5d6d7e"/><circle cx="192" cy="199" r="8" fill="#5d6d7e"/>
+</svg>
